@@ -197,6 +197,105 @@
     "previous": "4.1%",
     "stamp": "20261129T141642Z"
   },
+  "38553422f9fb9a8e4a85@usd-high-impact": {
+    "uid": "38553422f9fb9a8e4a85@usd-high-impact",
+    "country": "EUR",
+    "title": "ECB President-Designate Hernandez de Cos Speaks",
+    "start": "2026-12-07T13:30:00+00:00",
+    "forecast": "",
+    "previous": "",
+    "stamp": "20261210T195920Z"
+  },
+  "a5add16632f98ef56722@usd-high-impact": {
+    "uid": "a5add16632f98ef56722@usd-high-impact",
+    "country": "AUD",
+    "title": "Cash Rate",
+    "start": "2026-12-08T03:30:00+00:00",
+    "forecast": "4.85%",
+    "previous": "4.85%",
+    "stamp": "20261210T195920Z"
+  },
+  "181fcf278c9408a4cec6@usd-high-impact": {
+    "uid": "181fcf278c9408a4cec6@usd-high-impact",
+    "country": "AUD",
+    "title": "RBA Rate Statement",
+    "start": "2026-12-08T03:30:00+00:00",
+    "forecast": "",
+    "previous": "",
+    "stamp": "20261210T195920Z"
+  },
+  "9068ab8b8c0a0c5ff34e@usd-high-impact": {
+    "uid": "9068ab8b8c0a0c5ff34e@usd-high-impact",
+    "country": "AUD",
+    "title": "RBA Press Conference",
+    "start": "2026-12-08T04:30:00+00:00",
+    "forecast": "",
+    "previous": "",
+    "stamp": "20261210T195920Z"
+  },
+  "466abaf159593cf34a06@usd-high-impact": {
+    "uid": "466abaf159593cf34a06@usd-high-impact",
+    "country": "NZD",
+    "title": "Official Cash Rate",
+    "start": "2026-12-09T01:00:00+00:00",
+    "forecast": "3.00%",
+    "previous": "2.75%",
+    "stamp": "20261210T195920Z"
+  },
+  "1a6718c660a038b0e287@usd-high-impact": {
+    "uid": "1a6718c660a038b0e287@usd-high-impact",
+    "country": "NZD",
+    "title": "RBNZ Monetary Policy Statement",
+    "start": "2026-12-09T01:00:00+00:00",
+    "forecast": "",
+    "previous": "",
+    "stamp": "20261210T195920Z"
+  },
+  "ade13112e9269ba471e2@usd-high-impact": {
+    "uid": "ade13112e9269ba471e2@usd-high-impact",
+    "country": "NZD",
+    "title": "RBNZ Rate Statement",
+    "start": "2026-12-09T01:00:00+00:00",
+    "forecast": "",
+    "previous": "",
+    "stamp": "20261210T195920Z"
+  },
+  "fadf68cff325384a0677@usd-high-impact": {
+    "uid": "fadf68cff325384a0677@usd-high-impact",
+    "country": "NZD",
+    "title": "RBNZ Press Conference",
+    "start": "2026-12-09T02:00:00+00:00",
+    "forecast": "",
+    "previous": "",
+    "stamp": "20261210T195920Z"
+  },
+  "7f72e5a876af4bc7696f@usd-high-impact": {
+    "uid": "7f72e5a876af4bc7696f@usd-high-impact",
+    "country": "CAD",
+    "title": "BOC Rate Statement",
+    "start": "2026-12-09T14:45:00+00:00",
+    "forecast": "",
+    "previous": "",
+    "stamp": "20261210T195920Z"
+  },
+  "64af8d2f0970dc4e681b@usd-high-impact": {
+    "uid": "64af8d2f0970dc4e681b@usd-high-impact",
+    "country": "CAD",
+    "title": "Overnight Rate",
+    "start": "2026-12-09T14:45:00+00:00",
+    "forecast": "2.75%",
+    "previous": "2.50%",
+    "stamp": "20261210T195920Z"
+  },
+  "803212701e140b2d3a67@usd-high-impact": {
+    "uid": "803212701e140b2d3a67@usd-high-impact",
+    "country": "CAD",
+    "title": "BOC Press Conference",
+    "start": "2026-12-09T15:30:00+00:00",
+    "forecast": "",
+    "previous": "",
+    "stamp": "20261210T195920Z"
+  },
   "af7d6eb6c255b682da66@usd-high-impact": {
     "uid": "af7d6eb6c255b682da66@usd-high-impact",
     "country": "USD",
@@ -233,6 +332,33 @@
     "previous": "",
     "stamp": "20261206T142554Z"
   },
+  "42487d217211bdb2654c@usd-high-impact": {
+    "uid": "42487d217211bdb2654c@usd-high-impact",
+    "country": "CHF",
+    "title": "SNB Monetary Policy Assessment",
+    "start": "2026-12-10T08:30:00+00:00",
+    "forecast": "",
+    "previous": "",
+    "stamp": "20261210T195920Z"
+  },
+  "c40004bf1c641e54f9da@usd-high-impact": {
+    "uid": "c40004bf1c641e54f9da@usd-high-impact",
+    "country": "CHF",
+    "title": "SNB Policy Rate",
+    "start": "2026-12-10T08:30:00+00:00",
+    "forecast": "0.00%",
+    "previous": "0.00%",
+    "stamp": "20261210T195920Z"
+  },
+  "46dd33d6b547a49879b5@usd-high-impact": {
+    "uid": "46dd33d6b547a49879b5@usd-high-impact",
+    "country": "CHF",
+    "title": "SNB Press Conference",
+    "start": "2026-12-10T09:00:00+00:00",
+    "forecast": "",
+    "previous": "",
+    "stamp": "20261210T195920Z"
+  },
   "09f770216520bd874727@usd-high-impact": {
     "uid": "09f770216520bd874727@usd-high-impact",
     "country": "USD",
@@ -268,5 +394,14 @@
     "forecast": "2.9%",
     "previous": "2.6%",
     "stamp": "20261206T142554Z"
+  },
+  "51f370251c26d4e0f431@usd-high-impact": {
+    "uid": "51f370251c26d4e0f431@usd-high-impact",
+    "country": "GBP",
+    "title": "GDP m/m",
+    "start": "2026-12-11T07:00:00+00:00",
+    "forecast": "0.1%",
+    "previous": "0.2%",
+    "stamp": "20261210T195920Z"
   }
 }
