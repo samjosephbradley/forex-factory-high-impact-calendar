@@ -1,22 +1,4 @@
 {
-  "e0bf3b287fc7cca7995d@usd-high-impact": {
-    "uid": "e0bf3b287fc7cca7995d@usd-high-impact",
-    "country": "USD",
-    "title": "Advance GDP q/q",
-    "start": "2026-10-29T12:30:00+00:00",
-    "forecast": "3.2%",
-    "previous": "1.5%",
-    "stamp": "20261025T094922Z"
-  },
-  "6d8ef5e268f7be415762@usd-high-impact": {
-    "uid": "6d8ef5e268f7be415762@usd-high-impact",
-    "country": "USD",
-    "title": "Core PCE Price Index m/m",
-    "start": "2026-10-29T12:30:00+00:00",
-    "forecast": "0.3%",
-    "previous": "0.2%",
-    "stamp": "20261025T094922Z"
-  },
   "777aa50ad3e8588d6f8d@usd-high-impact": {
     "uid": "777aa50ad3e8588d6f8d@usd-high-impact",
     "country": "USD",
