@@ -1,31 +1,4 @@
 {
-  "13fe7deab254b70f351f@usd-high-impact": {
-    "uid": "13fe7deab254b70f351f@usd-high-impact",
-    "country": "USD",
-    "title": "FOMC Statement",
-    "start": "2026-10-28T18:00:00+00:00",
-    "forecast": "",
-    "previous": "",
-    "stamp": "20261025T094922Z"
-  },
-  "5c86759277592db5c7de@usd-high-impact": {
-    "uid": "5c86759277592db5c7de@usd-high-impact",
-    "country": "USD",
-    "title": "Federal Funds Rate",
-    "start": "2026-10-28T18:00:00+00:00",
-    "forecast": "4.00%",
-    "previous": "4.00%",
-    "stamp": "20261025T094922Z"
-  },
-  "b21f821bb38f5dc40455@usd-high-impact": {
-    "uid": "b21f821bb38f5dc40455@usd-high-impact",
-    "country": "USD",
-    "title": "FOMC Press Conference",
-    "start": "2026-10-28T18:30:00+00:00",
-    "forecast": "",
-    "previous": "",
-    "stamp": "20261025T094922Z"
-  },
   "e0bf3b287fc7cca7995d@usd-high-impact": {
     "uid": "e0bf3b287fc7cca7995d@usd-high-impact",
     "country": "USD",
@@ -403,5 +376,194 @@
     "forecast": "0.1%",
     "previous": "0.2%",
     "stamp": "20261210T195920Z"
+  },
+  "2fae7ded1cb5eb7900bb@usd-high-impact": {
+    "uid": "2fae7ded1cb5eb7900bb@usd-high-impact",
+    "country": "CAD",
+    "title": "CPI m/m",
+    "start": "2026-12-14T13:30:00+00:00",
+    "forecast": "-0.4%",
+    "previous": "0.2%",
+    "stamp": "20261213T071722Z"
+  },
+  "92463a8525783f180e23@usd-high-impact": {
+    "uid": "92463a8525783f180e23@usd-high-impact",
+    "country": "CAD",
+    "title": "Median CPI y/y",
+    "start": "2026-12-14T13:30:00+00:00",
+    "forecast": "2.1%",
+    "previous": "2.0%",
+    "stamp": "20261213T071722Z"
+  },
+  "57ae1331c3b6d62559bb@usd-high-impact": {
+    "uid": "57ae1331c3b6d62559bb@usd-high-impact",
+    "country": "CAD",
+    "title": "Trimmed CPI y/y",
+    "start": "2026-12-14T13:30:00+00:00",
+    "forecast": "1.9%",
+    "previous": "1.8%",
+    "stamp": "20261213T071722Z"
+  },
+  "7ed0a6d2a06601a12cb1@usd-high-impact": {
+    "uid": "7ed0a6d2a06601a12cb1@usd-high-impact",
+    "country": "GBP",
+    "title": "Unemployment Rate",
+    "start": "2026-12-15T07:00:00+00:00",
+    "forecast": "4.6%",
+    "previous": "4.6%",
+    "stamp": "20261213T071722Z"
+  },
+  "a09943d2b8028ef2ca89@usd-high-impact": {
+    "uid": "a09943d2b8028ef2ca89@usd-high-impact",
+    "country": "USD",
+    "title": "Core PPI m/m",
+    "start": "2026-12-15T13:30:00+00:00",
+    "forecast": "0.2%",
+    "previous": "0.3%",
+    "stamp": "20261213T071722Z"
+  },
+  "fec158047bbc6372b5c5@usd-high-impact": {
+    "uid": "fec158047bbc6372b5c5@usd-high-impact",
+    "country": "USD",
+    "title": "PPI m/m",
+    "start": "2026-12-15T13:30:00+00:00",
+    "forecast": "-0.2%",
+    "previous": "0.3%",
+    "stamp": "20261213T071722Z"
+  },
+  "ae95f169cbdfd192369c@usd-high-impact": {
+    "uid": "ae95f169cbdfd192369c@usd-high-impact",
+    "country": "GBP",
+    "title": "CPI y/y",
+    "start": "2026-12-16T07:00:00+00:00",
+    "forecast": "3.7%",
+    "previous": "3.6%",
+    "stamp": "20261213T071722Z"
+  },
+  "86832611574ba8a6f189@usd-high-impact": {
+    "uid": "86832611574ba8a6f189@usd-high-impact",
+    "country": "USD",
+    "title": "Core Retail Sales m/m",
+    "start": "2026-12-16T13:30:00+00:00",
+    "forecast": "-0.1%",
+    "previous": "0.6%",
+    "stamp": "20261213T071722Z"
+  },
+  "97926548110c5dd7fda3@usd-high-impact": {
+    "uid": "97926548110c5dd7fda3@usd-high-impact",
+    "country": "USD",
+    "title": "Retail Sales m/m",
+    "start": "2026-12-16T13:30:00+00:00",
+    "forecast": "0.0%",
+    "previous": "0.2%",
+    "stamp": "20261213T071722Z"
+  },
+  "60ce775aa478bf6f6d41@usd-high-impact": {
+    "uid": "60ce775aa478bf6f6d41@usd-high-impact",
+    "country": "NZD",
+    "title": "GDP q/q",
+    "start": "2026-12-16T21:45:00+00:00",
+    "forecast": "0.5%",
+    "previous": "0.2%",
+    "stamp": "20261213T071722Z"
+  },
+  "b835290afb582d3260df@usd-high-impact": {
+    "uid": "b835290afb582d3260df@usd-high-impact",
+    "country": "AUD",
+    "title": "Employment Change",
+    "start": "2026-12-17T00:30:00+00:00",
+    "forecast": "20.5K",
+    "previous": "-43.5K",
+    "stamp": "20261213T071722Z"
+  },
+  "546bb588221cc65710d4@usd-high-impact": {
+    "uid": "546bb588221cc65710d4@usd-high-impact",
+    "country": "AUD",
+    "title": "Unemployment Rate",
+    "start": "2026-12-17T00:30:00+00:00",
+    "forecast": "4.9%",
+    "previous": "4.9%",
+    "stamp": "20261213T071722Z"
+  },
+  "6c41b98c3983c4d1b08a@usd-high-impact": {
+    "uid": "6c41b98c3983c4d1b08a@usd-high-impact",
+    "country": "GBP",
+    "title": "MPC Official Bank Rate Votes",
+    "start": "2026-12-17T12:00:00+00:00",
+    "forecast": "6-0-3",
+    "previous": "9-0-0",
+    "stamp": "20261213T071722Z"
+  },
+  "993d5a8ff7899f5d961e@usd-high-impact": {
+    "uid": "993d5a8ff7899f5d961e@usd-high-impact",
+    "country": "GBP",
+    "title": "Monetary Policy Summary",
+    "start": "2026-12-17T12:00:00+00:00",
+    "forecast": "",
+    "previous": "",
+    "stamp": "20261213T071722Z"
+  },
+  "9f207ad7bbfa9507b67e@usd-high-impact": {
+    "uid": "9f207ad7bbfa9507b67e@usd-high-impact",
+    "country": "GBP",
+    "title": "Official Bank Rate",
+    "start": "2026-12-17T12:00:00+00:00",
+    "forecast": "4.25%",
+    "previous": "4.00%",
+    "stamp": "20261213T071722Z"
+  },
+  "8fafb23eff9239c180c6@usd-high-impact": {
+    "uid": "8fafb23eff9239c180c6@usd-high-impact",
+    "country": "EUR",
+    "title": "Main Refinancing Rate",
+    "start": "2026-12-17T13:15:00+00:00",
+    "forecast": "2.90%",
+    "previous": "2.65%",
+    "stamp": "20261213T071722Z"
+  },
+  "a577030533be0de88ee2@usd-high-impact": {
+    "uid": "a577030533be0de88ee2@usd-high-impact",
+    "country": "EUR",
+    "title": "Monetary Policy Statement",
+    "start": "2026-12-17T13:15:00+00:00",
+    "forecast": "",
+    "previous": "",
+    "stamp": "20261213T071722Z"
+  },
+  "ca50c36f1036a89c4c10@usd-high-impact": {
+    "uid": "ca50c36f1036a89c4c10@usd-high-impact",
+    "country": "EUR",
+    "title": "ECB Press Conference",
+    "start": "2026-12-17T13:45:00+00:00",
+    "forecast": "",
+    "previous": "",
+    "stamp": "20261213T071722Z"
+  },
+  "4673e98d901f5456f39a@usd-high-impact": {
+    "uid": "4673e98d901f5456f39a@usd-high-impact",
+    "country": "JPY",
+    "title": "BOJ Policy Rate",
+    "start": "2026-12-18T03:30:00+00:00",
+    "forecast": "<1.50%",
+    "previous": "<1.25%",
+    "stamp": "20261213T071722Z"
+  },
+  "594f73e1e06e73e891b2@usd-high-impact": {
+    "uid": "594f73e1e06e73e891b2@usd-high-impact",
+    "country": "JPY",
+    "title": "Monetary Policy Statement",
+    "start": "2026-12-18T03:30:00+00:00",
+    "forecast": "",
+    "previous": "",
+    "stamp": "20261213T071722Z"
+  },
+  "be274900233bc9d963c8@usd-high-impact": {
+    "uid": "be274900233bc9d963c8@usd-high-impact",
+    "country": "JPY",
+    "title": "BOJ Press Conference",
+    "start": "2026-12-18T06:30:00+00:00",
+    "forecast": "",
+    "previous": "",
+    "stamp": "20261213T071722Z"
   }
 }
