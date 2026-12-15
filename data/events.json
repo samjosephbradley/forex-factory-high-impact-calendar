@@ -409,9 +409,9 @@
     "country": "USD",
     "title": "PPI m/m",
     "start": "2026-12-15T13:30:00+00:00",
-    "forecast": "-0.2%",
+    "forecast": "-0.1%",
     "previous": "0.3%",
-    "stamp": "20261213T071722Z"
+    "stamp": "20261215T065538Z"
   },
   "ae95f169cbdfd192369c@usd-high-impact": {
     "uid": "ae95f169cbdfd192369c@usd-high-impact",
@@ -454,9 +454,9 @@
     "country": "AUD",
     "title": "Employment Change",
     "start": "2026-12-17T00:30:00+00:00",
-    "forecast": "20.5K",
+    "forecast": "23.0K",
     "previous": "-43.5K",
-    "stamp": "20261213T071722Z"
+    "stamp": "20261215T065538Z"
   },
   "546bb588221cc65710d4@usd-high-impact": {
     "uid": "546bb588221cc65710d4@usd-high-impact",
@@ -472,9 +472,9 @@
     "country": "GBP",
     "title": "MPC Official Bank Rate Votes",
     "start": "2026-12-17T12:00:00+00:00",
-    "forecast": "6-0-3",
+    "forecast": "5-0-4",
     "previous": "9-0-0",
-    "stamp": "20261213T071722Z"
+    "stamp": "20261215T065538Z"
   },
   "993d5a8ff7899f5d961e@usd-high-impact": {
     "uid": "993d5a8ff7899f5d961e@usd-high-impact",
