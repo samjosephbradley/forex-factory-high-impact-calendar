@@ -521,23 +521,23 @@
     "previous": "",
     "stamp": "20261213T071722Z"
   },
-  "4673e98d901f5456f39a@usd-high-impact": {
-    "uid": "4673e98d901f5456f39a@usd-high-impact",
+  "028b621d31a5e5c1d649@usd-high-impact": {
+    "uid": "028b621d31a5e5c1d649@usd-high-impact",
     "country": "JPY",
     "title": "BOJ Policy Rate",
-    "start": "2026-12-18T03:30:00+00:00",
+    "start": "2026-12-18T02:53:00+00:00",
     "forecast": "<1.50%",
     "previous": "<1.25%",
-    "stamp": "20261213T071722Z"
+    "stamp": "20261218T055415Z"
   },
-  "594f73e1e06e73e891b2@usd-high-impact": {
-    "uid": "594f73e1e06e73e891b2@usd-high-impact",
+  "ac1c98ecf1d586460590@usd-high-impact": {
+    "uid": "ac1c98ecf1d586460590@usd-high-impact",
     "country": "JPY",
     "title": "Monetary Policy Statement",
-    "start": "2026-12-18T03:30:00+00:00",
+    "start": "2026-12-18T02:53:00+00:00",
     "forecast": "",
     "previous": "",
-    "stamp": "20261213T071722Z"
+    "stamp": "20261218T055415Z"
   },
   "be274900233bc9d963c8@usd-high-impact": {
     "uid": "be274900233bc9d963c8@usd-high-impact",
